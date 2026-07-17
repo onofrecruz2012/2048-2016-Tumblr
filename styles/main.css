@@ -1,0 +1,188 @@
+@-webkit-keyframes move-up {
+  0% {
+    top: 25px;
+    opacity: 1; }
+
+  100% {
+    top: -50px;
+    opacity: 0; } }
+@-moz-keyframes move-up {
+  0% {
+    top: 25px;
+    opacity: 1; }
+
+  100% {
+    top: -50px;
+    opacity: 0; } }
+@keyframes move-up {
+  0% {
+    top: 25px;
+    opacity: 1; }
+
+  100% {
+    top: -50px;
+    opacity: 0; } }
+.scores-container {
+.scores-container, .scores-points {
+  text-align: right; }
+
+.score-container, .best-container {
+.score-container, .best-container,
+.score-points, .best-points {
+  overflow: hidden;
+  position: relative;
+  display: inline-block;
+  background: #f67098;
+  padding: 15px 0px;
+  font-size: 19px;
+  text-transform: uppercase;
+  text-transform: capitalize;
+  height: 19px;
+  line-height: 41px;
+  font-weight: bold;
+@@ -78,7 +79,8 @@
+  text-align: center;
+  width: 49%;
+  float: left; }
+  .score-container:after, .best-container:after {
+  .score-container:after, .best-container:after,
+	.score-points:after, .best-points:after {
+    position: absolute;
+    width: 100%;
+    top: 10px;
+@@ -106,12 +108,18 @@
+
+.best-container {
+  float: right; }
+.best-points {
+  float: right; }
+
+.score-container:after {
+  content: "Score"; }
+  content: "Cupcake"; }
+.score-points:after {
+  content: "Kcal"; }
+
+.best-container:after {
+  content: "Best"; }
+  content: "Cupcake Max"; }
+.best-points:after {
+	content: "Kcal Max"; }
+
+p {
+  margin-top: 0;
+@@ -551,7 +559,8 @@
+    width: 280px;
+    margin: 0 auto; }
+
+  .score-container, .best-container {
+  .score-container, .best-container,
+  .score-points, .best-points {
+    margin-top: 0;
+    padding: 15px 0px;
+    min-width: 40px; }
+@@ -759,103 +768,103 @@
+  .legend-row p {
+    margin-left: 93.33333px;
+    margin-top: 23.33333px;
+    text-transform: uppercase; }
+    text-transform: capitalize; }
+
+.legend-grid {
+  position: relative;
+  padding: 7.5px;
+  cursor: default;
+  -webkit-touch-callout: none;
+  -ms-touch-callout: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -ms-touch-action: none;
+  touch-action: none;
+  background: #f67098;
+  border-radius: 4px;
+  width: 73px;
+  height: 73px;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  float: left; }
+
+.legend-cell {
+  width: 57.5px;
+  height: 57.5px;
+  margin-right: 7.5px;
+  float: left;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.35); }
+  .legend-cell img {
+    width: 100%;
+    height: 100%; }
+
+.cell-2 {
+  background: white;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0), inset 0 0 0 1px rgba(255, 255, 255, 0); }
+
+.cell-4 {
+  background: #eeeaf1;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0), inset 0 0 0 1px rgba(255, 255, 255, 0); }
+
+.cell-8 {
+  color: white;
+  background: #ddd5e3;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0), inset 0 0 0 1px rgba(255, 255, 255, 0); }
+
+.cell-16 {
+  color: white;
+  background: #ccc0d5;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0), inset 0 0 0 1px rgba(255, 255, 255, 0); }
+
+.cell-32 {
+  color: white;
+  background: #bcabc7;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0.07937), inset 0 0 0 1px rgba(255, 255, 255, 0.04762); }
+
+.cell-64 {
+  color: white;
+  background: #ab96b9;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0.15873), inset 0 0 0 1px rgba(255, 255, 255, 0.09524); }
+
+.cell-128 {
+  color: white;
+  background: #9a81ab;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0.2381), inset 0 0 0 1px rgba(255, 255, 255, 0.14286); }
+
+.cell-256 {
+  color: white;
+  background: #8a6c9d;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0.31746), inset 0 0 0 1px rgba(255, 255, 255, 0.19048); }
+
+.cell-512 {
+  color: white;
+  background: #79578f;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0.39683), inset 0 0 0 1px rgba(255, 255, 255, 0.2381); }
+
+.cell-1024 {
+  color: white;
+  background: #684281;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0.47619), inset 0 0 0 1px rgba(255, 255, 255, 0.28571); }
+
+.cell-2048 {
+  color: white;
+  background: #582e74;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0.55556), inset 0 0 0 1px rgba(255, 255, 255, 0.33333); }
+
+.cell-4096 {
+  color: white;
+  background: #582e74;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0.6), inset 0 0 0 1px rgba(255, 255, 255, 0.38); }
+
+.cell-8192 {
+  color: white;
+  background: #582e74;
+  box-shadow: 0 0 30px 5px rgba(0, 0, 255, 0.7), inset 0 0 0 1px rgba(255, 255, 255, 0.43); }
+
+.repo-link {
+  margin-top: 40px;
+  margin-right: 20px;
+  text-align: right; }
